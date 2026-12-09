@@ -1,0 +1,27 @@
+PREÇOS DE JOGOS — BRASIL (lojas oficiais)
+Consulta: 09/12/2026 17:55 (Brasília)
+Fonte dos dados: cache de 09/12/2026 17:55 (há 37 min) — atualização em andamento
+Última consulta completa bem-sucedida: 09/12/2026 17:55
+Falhas nesta consulta: nenhuma
+Seção Steam BR: 12 registros.
+
+== STEAM BR ==
+[PC] Age of Empires II: Definitive Edition — R$ 89,99 | preço cheio | https://store.steampowered.com/app/813780/?cc=br&l=brazilian
+[PC] Age of Empires IV: Anniversary Edition — R$ 99,99 | preço cheio | https://store.steampowered.com/app/1466860/?cc=br&l=brazilian
+[PC] Anno 117: Pax Romana — R$ 299,99 | preço cheio | https://store.steampowered.com/app/3274580/?cc=br&l=brazilian
+[PC] Anno 1800 — R$ 179,99 | preço cheio | https://store.steampowered.com/app/916440/?cc=br&l=brazilian
+[PC] Tropico 7 — R$ 215,10 | original R$ 239,00 | -10% | promoção até 28 de janeiro | https://store.steampowered.com/app/1853440/?cc=br&l=brazilian
+[PC] Call of Duty®: Modern Warfare® 4 — R$ 299,00 | preço cheio | https://store.steampowered.com/app/4435490/?cc=br&l=brazilian
+[PC] Gears of War: E-Day — R$ 299,00 | preço cheio | https://store.steampowered.com/app/3010850/?cc=br&l=brazilian
+[PC] Resonance: A Plague Tale Legacy — R$ 179,99 | preço cheio | https://store.steampowered.com/app/2713000/?cc=br&l=brazilian
+[PC] Commandos: Origins — R$ 131,40 | original R$ 219,00 | -40% | promoção até 17 de dezembro | https://store.steampowered.com/app/1479730/?cc=br&l=brazilian
+[PC] Commandos 2: Men of Courage — R$ 19,00 | preço cheio | https://store.steampowered.com/app/6830/?cc=br&l=brazilian
+[PC] inKONBINI: One Store. Many Stories — R$ 62,00 | preço cheio | https://store.steampowered.com/app/2723430/?cc=br&l=brazilian
+[PC] Mega Man 11 — R$ 19,35 | original R$ 129,00 | -85% | promoção até 17 de dezembro | https://store.steampowered.com/app/742300/?cc=br&l=brazilian
+
+== OBSERVAÇÕES ==
+- A lista principal cobre 42 jogos distintos; o mesmo jogo pode aparecer em mais de uma plataforma e/ou edição, por isso o número de registros é maior que o número de jogos. Não há duplicidade: cada registro é um preço diferente (outra plataforma ou outra edição).
+- Commandos: Origins (Switch 2) lança em 15/12/2026; preço BR ainda não publicado na eShop.
+- Gears of War: E-Day no Xbox: a página da Xbox Store não expõe o preço no HTML; o preço da Steam acima é a referência (mesmo jogo).
+- Edições sem URL verificada neste endpoint (conferir direto na PS Store se necessário): Ninja Gaiden 4 Standard, Dying Light: The Beast Standard, TopSpin 2K25 Deluxe.
+- Metacritic e menores preços históricos não vêm neste endpoint; usar a tabela de referência do prompt.

@@ -1,0 +1,35 @@
+PREÇOS DE JOGOS — BRASIL (lojas oficiais)
+Consulta: 09/12/2026 18:32 (Brasília)
+Fonte dos dados: ao vivo
+Última consulta completa bem-sucedida: 09/12/2026 18:32
+Falhas nesta consulta: nenhuma
+Seção PlayStation Store BR: 20 registros.
+
+== PLAYSTATION STORE BR ==
+[PS5] The Blood of Dawnwalker (Padrão) — R$ 399,90 | preço cheio | https://store.playstation.com/pt-br/product/EP0700-PPSA28000_00-DAWNWALKER00GAME
+[PS5] The Blood of Dawnwalker (Edição Eclipse) — R$ 455,90 | preço cheio | https://store.playstation.com/pt-br/product/EP0700-PPSA28000_00-DAWNWALKER000DLX
+[PS5] A Plague Tale: Requiem — R$ 299,90 | preço cheio | https://store.playstation.com/pt-br/concept/10002255
+[PS5] Resonance: A Plague Tale Legacy — R$ 339,90 | preço cheio | https://store.playstation.com/pt-br/product/EP4133-PPSA30601_00-RESONANCEAPLAGUE
+[PS4/PS5] NieR Replicant ver.1.22474487139... — R$ 99,96 | original R$ 249,90 | -60% | promoção até 22/12/2026 04:59 | https://store.playstation.com/pt-br/product/UP0082-CUSA18774_00-0000000000000000/
+[PS5] Metaphor: ReFantazio — R$ 167,90 | preço cheio | https://store.playstation.com/pt-br/concept/10001029
+[PS5] Hela — R$ 169,90 | preço cheio | https://store.playstation.com/pt-br/concept/10012485/
+[PS5] Bus Bound (Deluxe) — R$ 149,43 | original R$ 229,90 | -35% | promoção até 22/12/2026 04:59 | https://store.playstation.com/pt-br/product/EP6853-PPSA22482_00-BUSBOUNDDE000000/
+[PS5] Kingdom Hearts III + Re Mind — R$ 229,90 | preço cheio | https://store.playstation.com/pt-br/product/UP0082-PPSA35999_00-KHHD03RMX0000000
+[PS5] LEGO Batman: O Legado do Cavaleiro das Trevas (Padrão) — R$ 299,90 | preço cheio | https://store.playstation.com/pt-br/product/UP1018-PPSA16833_00-LEGOBATMAN000000
+[PS5] LEGO Batman: O Legado do Cavaleiro das Trevas (Deluxe) — R$ 399,90 | preço cheio | https://store.playstation.com/pt-br/product/UP1018-PPSA16833_00-LEGOBATMANDLXEDT
+[PS5] NBA 2K26 — R$ 399,90 | preço cheio | https://store.playstation.com/pt-br/product/UP1001-PPSA28420_00-NBA2K26000000000
+[PS5] NBA 2K27 — R$ 349,00 | preço cheio | https://store.playstation.com/pt-br/product/UP1001-PPSA35889_00-NBA2K27000000000/
+[PS5] TopSpin 2K25 (Cross-Gen) — R$ 99,90 | preço cheio | https://store.playstation.com/pt-br/product/UP1001-PPSA06898_00-TS2K25CROSSGENED
+[PS5] Tennis Elbow 4 — R$ 104,90 | preço cheio | https://store.playstation.com/pt-br/product/EP5374-CUSA49952_00-0125272499443437
+[PS5] Dying Light: The Beast (Deluxe) — R$ 182,45 | original R$ 364,90 | -50% | promoção até 15/12/2026 04:59 | https://store.playstation.com/pt-br/product/UP3050-PPSA24002_00-DLTBDELUXE000000
+[PS5] Dying Light 2: Stay Human (Reloaded) — R$ 264,90 | preço cheio | https://store.playstation.com/pt-br/product/UP3050-PPSA02261_00-DL2GAME0000000US
+[PS5] Ninja Gaiden 4 (Deluxe) — R$ 187,00 | original R$ 374,00 | -50% | promoção até 15/12/2026 04:59 | https://store.playstation.com/pt-br/product/UP6312-PPSA25258_00-0798186762418504
+[PS5] Call of Duty: Modern Warfare 4 — R$ 349,90 | preço cheio | https://store.playstation.com/pt-br/concept/10001130/
+[PS5] inKONBINI: One Store. Many Stories — R$ 77,00 | preço cheio | https://store.playstation.com/pt-br/concept/10011644
+
+== OBSERVAÇÕES ==
+- A lista principal cobre 42 jogos distintos; o mesmo jogo pode aparecer em mais de uma plataforma e/ou edição, por isso o número de registros é maior que o número de jogos. Não há duplicidade: cada registro é um preço diferente (outra plataforma ou outra edição).
+- Commandos: Origins (Switch 2) lança em 15/12/2026; preço BR ainda não publicado na eShop.
+- Gears of War: E-Day no Xbox: a página da Xbox Store não expõe o preço no HTML; o preço da Steam acima é a referência (mesmo jogo).
+- Edições sem URL verificada neste endpoint (conferir direto na PS Store se necessário): Ninja Gaiden 4 Standard, Dying Light: The Beast Standard, TopSpin 2K25 Deluxe.
+- Metacritic e menores preços históricos não vêm neste endpoint; usar a tabela de referência do prompt.

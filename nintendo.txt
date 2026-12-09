@@ -1,0 +1,38 @@
+PREÇOS DE JOGOS — BRASIL (lojas oficiais)
+Consulta: 09/12/2026 18:32 (Brasília)
+Fonte dos dados: ao vivo
+Última consulta completa bem-sucedida: 09/12/2026 18:32
+Falhas nesta consulta: nenhuma
+Seção Nintendo eShop BR: 23 registros.
+
+== NINTENDO eSHOP BR ==
+[Switch] Life is Strange: Arcadia Bay Collection — R$ 214,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/life-is-strange-arcadia-bay-collection-switch/
+[Switch] Pikmin 4 — R$ 389,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/pikmin-4-switch/
+[Switch 2] Metaphor: ReFantazio — R$ 167,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/metaphor-refantazio-switch-2/
+[Switch 2] Hela — R$ 101,99 | original R$ 119,99 | -15% | promoção até 15/12/2026 06:59 | https://www.nintendo.com/pt-br/store/products/hela-of-mice-and-magic-switch-2/
+[Switch] TIEBREAK: Official Game of the ATP and WTA — R$ 264,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/tiebreak-grand-slam-edition-switch/
+[Switch 2] Split Fiction — R$ 249,00 | preço cheio | https://www.nintendo.com/pt-br/store/products/split-fiction-switch-2/
+[Switch 2] Yoshi and the Mysterious Book — R$ 329,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/yoshi-and-the-mysterious-book-switch-2/
+[Switch 2] Ys X: Proud Nordics (Padrão) — R$ 369,99 | preço cheio | https://www.nintendo.com/pt-br/store/products/ys-x-proud-nordics-switch-2/
+[Switch 2] Ys X: Proud Nordics (Deluxe) — R$ 524,99 | preço cheio | https://www.nintendo.com/pt-br/store/products/ys-x-proud-nordics-switch-2/
+[Switch 2] Ys X: Proud Nordics (Ultimate) — R$ 829,99 | preço cheio | https://www.nintendo.com/pt-br/store/products/ys-x-proud-nordics-switch-2/
+[Switch 2] Ys VIII: Lacrimosa of Dana — R$ 209,99 | preço cheio | pré-venda ainda não aberta | https://www.nintendo.com/pt-br/store/products/ys-viii-lacrimosa-of-dana-switch-2/
+[Switch 2] Tales of Arise: Premium Edition — R$ 399,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/tales-of-arise-beyond-the-dawn-premium-edition-switch-2/
+[Switch 2] LEGO Batman: O Legado do Cavaleiro das Trevas (Padrão) — R$ 299,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/lego-batman-legacy-of-the-dark-knight-switch-2/
+[Switch 2] LEGO Batman: O Legado do Cavaleiro das Trevas (Deluxe) — R$ 399,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/lego-batman-legacy-of-the-dark-knight-switch-2/
+[Switch 2] Mario Tennis Fever — R$ 389,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/mario-tennis-fever-switch-2/
+[Switch 2] Rayman Legends Retold — R$ 199,99 | preço cheio | https://www.nintendo.com/pt-br/store/products/rayman-legends-retold-switch-2/
+[Switch] Super Mario Maker 2 — R$ 329,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/super-mario-maker-2-switch/
+[Switch] Mega Man 11 — R$ 128,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/mega-man-11-switch/
+[Switch] Digimon Survive — R$ 299,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/digimon-survive-switch/
+[Switch] ONE PIECE ODYSSEY DELUXE — R$ 299,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/one-piece-odyssey-deluxe-edition-switch/
+[Switch] Mega Man X Legacy Collection — R$ 82,50 | preço cheio | https://www.nintendo.com/pt-br/store/products/mega-man-x-legacy-collection-switch/
+[Switch] Mega Man X Legacy Collection 2 — R$ 82,50 | preço cheio | https://www.nintendo.com/pt-br/store/products/mega-man-x-legacy-collection-2-switch/
+[Switch] inKONBINI: One Store. Many Stories — R$ 61,60 | original R$ 77,00 | -20% | promoção até 10/12/2026 04:59 | https://www.nintendo.com/pt-br/store/products/inkonbini-one-store-many-stories-switch/
+
+== OBSERVAÇÕES ==
+- A lista principal cobre 42 jogos distintos; o mesmo jogo pode aparecer em mais de uma plataforma e/ou edição, por isso o número de registros é maior que o número de jogos. Não há duplicidade: cada registro é um preço diferente (outra plataforma ou outra edição).
+- Commandos: Origins (Switch 2) lança em 15/12/2026; preço BR ainda não publicado na eShop.
+- Gears of War: E-Day no Xbox: a página da Xbox Store não expõe o preço no HTML; o preço da Steam acima é a referência (mesmo jogo).
+- Edições sem URL verificada neste endpoint (conferir direto na PS Store se necessário): Ninja Gaiden 4 Standard, Dying Light: The Beast Standard, TopSpin 2K25 Deluxe.
+- Metacritic e menores preços históricos não vêm neste endpoint; usar a tabela de referência do prompt.
