@@ -1,0 +1,24 @@
+name: Atualizar snapshot de preços de jogos
+on:
+  schedule:
+    - cron: "30 8,17 * * *"
+  workflow_dispatch:
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+      - name: Gerar snapshot a partir do Worker
+        run: bash gerador-snapshot-estatico.sh .
+      - name: Publicar se mudou
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add precos.txt precos.html nintendo.txt steam.txt ps.txt extras.txt
+          if git diff --cached --quiet; then
+            echo "Sem mudanças — nada para publicar."
+          else
+            git commit -m "Atualizar snapshot de preços $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            git push
+          fi
