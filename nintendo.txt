@@ -1,7 +1,7 @@
 PREÇOS DE JOGOS — BRASIL (lojas oficiais)
-Consulta: 10/12/2026 07:23 (Brasília)
+Consulta: 10/12/2026 15:48 (Brasília)
 Fonte dos dados: ao vivo
-Última consulta completa bem-sucedida: 10/12/2026 07:23
+Última consulta completa bem-sucedida: 10/12/2026 15:48
 Falhas nesta consulta: nenhuma
 Seção Nintendo eShop BR: 23 registros.
 
@@ -18,7 +18,7 @@ Seção Nintendo eShop BR: 23 registros.
 [Switch 2] Ys X: Proud Nordics (Ultimate) — R$ 829,99 | preço cheio | https://www.nintendo.com/pt-br/store/products/ys-x-proud-nordics-switch-2/ | MC 83 | menor — | PT-BR: —
 [Switch 2] Ys VIII: Lacrimosa of Dana — R$ 209,99 | preço cheio | pré-venda ainda não aberta | https://www.nintendo.com/pt-br/store/products/ys-viii-lacrimosa-of-dana-switch-2/ | MC 82 | menor — | PT-BR: —
 [Switch 2] Tales of Arise: Premium Edition — R$ 399,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/tales-of-arise-beyond-the-dawn-premium-edition-switch-2/ | MC 79 | menor — | PT-BR: —
-[Switch 2] LEGO Batman: O Legado do Cavaleiro das Trevas (Padrão) — R$ 299,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/lego-batman-legacy-of-the-dark-knight-switch-2/ | MC 80 | menor — | PT-BR: —
+[Switch 2] LEGO Batman: O Legado do Cavaleiro das Trevas (Padrão) — R$ 179,94 | original R$ 299,90 | -40% | promoção até 04/01/2027 04:59 | https://www.nintendo.com/pt-br/store/products/lego-batman-legacy-of-the-dark-knight-switch-2/ | MC 80 | menor — | PT-BR: —
 [Switch 2] LEGO Batman: O Legado do Cavaleiro das Trevas (Deluxe) — R$ 399,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/lego-batman-legacy-of-the-dark-knight-switch-2/ | MC 80 | menor — | PT-BR: —
 [Switch 2] Mario Tennis Fever — R$ 389,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/mario-tennis-fever-switch-2/ | MC 76 | menor — | PT-BR: —
 [Switch 2] Rayman Legends Retold — R$ 199,99 | preço cheio | https://www.nintendo.com/pt-br/store/products/rayman-legends-retold-switch-2/ | MC 85 | menor — | PT-BR: —
