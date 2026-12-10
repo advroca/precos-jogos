@@ -1,36 +1,37 @@
 PREÇOS DE JOGOS — BRASIL (lojas oficiais)
-Consulta: 09/12/2026 18:32 (Brasília)
+Consulta: 10/12/2026 07:23 (Brasília)
 Fonte dos dados: ao vivo
-Última consulta completa bem-sucedida: 09/12/2026 18:32
+Última consulta completa bem-sucedida: 10/12/2026 07:23
 Falhas nesta consulta: nenhuma
-Seção Extras: 10 fixos + 8 especiais da Steam.
+Seção Extras: 10 fixos + 9 especiais da Steam.
 
 == EXTRAS — JOGOS FORA DA LISTA (para achar promoções) ==
 [Nintendo Switch — extras]
-[Switch] Hades — R$ 92,46 | preço cheio | https://www.nintendo.com/pt-br/store/products/hades-switch/
-[Switch] Batman: Arkham Trilogy — R$ 98,96 | original R$ 299,90 | -67% | promoção até 31/12/2026 04:59 | https://www.nintendo.com/pt-br/store/products/batman-arkham-trilogy-switch/
-[Switch] LEGO DC Super-Villains — R$ 299,99 | preço cheio | https://www.nintendo.com/pt-br/store/products/lego-dc-super-villains-switch/
-[Switch] LEGO Marvel Super Heroes — R$ 29,99 | original R$ 199,99 | -85% | promoção até 31/12/2026 04:59 | https://www.nintendo.com/pt-br/store/products/lego-marvel-super-heroes-switch/
-[Switch] Hollow Knight — R$ 27,99 | preço cheio | https://www.nintendo.com/pt-br/store/products/hollow-knight-switch/
-[Switch] Hollow Knight: Silksong — R$ 59,99 | preço cheio | https://www.nintendo.com/pt-br/store/products/hollow-knight-silksong-switch/
+[Switch] Hades — R$ 92,46 | preço cheio | https://www.nintendo.com/pt-br/store/products/hades-switch/ | MC — | menor — | PT-BR: —
+[Switch] Batman: Arkham Trilogy — R$ 98,96 | original R$ 299,90 | -67% | promoção até 31/12/2026 04:59 | https://www.nintendo.com/pt-br/store/products/batman-arkham-trilogy-switch/ | MC — | menor — | PT-BR: —
+[Switch] LEGO DC Super-Villains — R$ 299,99 | preço cheio | https://www.nintendo.com/pt-br/store/products/lego-dc-super-villains-switch/ | MC — | menor — | PT-BR: —
+[Switch] LEGO Marvel Super Heroes — R$ 29,99 | original R$ 199,99 | -85% | promoção até 31/12/2026 04:59 | https://www.nintendo.com/pt-br/store/products/lego-marvel-super-heroes-switch/ | MC — | menor — | PT-BR: —
+[Switch] Hollow Knight — R$ 27,99 | preço cheio | https://www.nintendo.com/pt-br/store/products/hollow-knight-switch/ | MC — | menor — | PT-BR: —
+[Switch] Hollow Knight: Silksong — R$ 59,99 | preço cheio | https://www.nintendo.com/pt-br/store/products/hollow-knight-silksong-switch/ | MC — | menor — | PT-BR: —
 [PlayStation — extras]
-[PS5] Devil May Cry 5 Special Edition — R$ 41,22 | original R$ 164,90 | -75% | promoção até 22/12/2026 04:59 | https://store.playstation.com/pt-br/product/UP0102-PPSA01442_00-DMC5SE0000000001
-[PS5] Street Fighter 6 — R$ 109,75 | original R$ 219,50 | -50% | promoção até 22/12/2026 04:59 | https://store.playstation.com/pt-br/concept/10001615
-[PS4/PS5] LEGO DC Super-Villains — R$ 22,99 | original R$ 229,99 | -90% | promoção até 15/12/2026 04:59 | https://store.playstation.com/pt-br/product/UP1018-CUSA11542_00-LEGODCVILLAINS00
-[PS4/PS5] LEGO Marvel Super Heroes — R$ 19,99 | original R$ 79,99 | -75% | promoção até 15/12/2026 04:59 | https://store.playstation.com/pt-br/product/UP1018-CUSA00083_00-LEGOMARVEL000000
+[PS5] Devil May Cry 5 Special Edition — R$ 41,22 | original R$ 164,90 | -75% | promoção até 22/12/2026 04:59 | https://store.playstation.com/pt-br/product/UP0102-PPSA01442_00-DMC5SE0000000001 | MC — | menor — | PT-BR: —
+[PS5] Street Fighter 6 — R$ 109,75 | original R$ 219,50 | -50% | promoção até 22/12/2026 04:59 | https://store.playstation.com/pt-br/concept/10001615 | MC — | menor — | PT-BR: —
+[PS4/PS5] LEGO DC Super-Villains — R$ 22,99 | original R$ 229,99 | -90% | promoção até 15/12/2026 04:59 | https://store.playstation.com/pt-br/product/UP1018-CUSA11542_00-LEGODCVILLAINS00 | MC — | menor — | PT-BR: —
+[PS4/PS5] LEGO Marvel Super Heroes — R$ 19,99 | original R$ 79,99 | -75% | promoção até 15/12/2026 04:59 | https://store.playstation.com/pt-br/product/UP1018-CUSA00083_00-LEGOMARVEL000000 | MC — | menor — | PT-BR: —
 [Steam — promoções em destaque (fora da lista)]
-[PC (Steam)] Grand Theft Auto V Enhanced — R$ 74,95 | original R$ 149,90 | -50% | https://store.steampowered.com/app/3240220/?cc=br&l=brazilian
-[PC (Steam)] Cyberpunk 2077 — R$ 59,97 | original R$ 199,90 | -70% | https://store.steampowered.com/app/1091500/?cc=br&l=brazilian
-[PC (Steam)] Red Dead Redemption — R$ 99,80 | original R$ 249,50 | -60% | https://store.steampowered.com/app/2668510/?cc=br&l=brazilian
-[PC (Steam)] Dying Light 2: Reloaded Edition — R$ 24,90 | original R$ 249,00 | -90% | https://store.steampowered.com/app/129576/?cc=br&l=brazilian
-[PC (Steam)] Project Zomboid — R$ 50,39 | original R$ 83,98 | -40% | https://store.steampowered.com/app/108600/?cc=br&l=brazilian
-[PC (Steam)] Hollow Knight — R$ 23,49 | original R$ 46,98 | -50% | https://store.steampowered.com/app/367520/?cc=br&l=brazilian
-[PC (Steam)] Resident Evil Requiem — R$ 170,43 | original R$ 299,00 | -43% | https://store.steampowered.com/app/3764200/?cc=br&l=brazilian
-[PC (Steam)] Cyberpunk 2077: Phantom Liberty — R$ 59,99 | original R$ 99,98 | -40% | https://store.steampowered.com/app/2138330/?cc=br&l=brazilian
+[PC (Steam)] Dying Light 2: Reloaded Edition — R$ 24,90 | original R$ 249,00 | -90% | https://store.steampowered.com/app/129576/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Grand Theft Auto V Enhanced — R$ 74,95 | original R$ 149,90 | -50% | https://store.steampowered.com/app/3240220/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Cyberpunk 2077 — R$ 59,97 | original R$ 199,90 | -70% | https://store.steampowered.com/app/1091500/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Project Zomboid — R$ 50,39 | original R$ 83,98 | -40% | https://store.steampowered.com/app/108600/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Red Dead Redemption — R$ 99,80 | original R$ 249,50 | -60% | https://store.steampowered.com/app/2668510/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Dying Light 2: Stay Human Digital Extras Edition — R$ 29,00 | original R$ 290,00 | -90% | https://store.steampowered.com/app/1150220/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Cyberpunk 2077: Phantom Liberty — R$ 59,99 | original R$ 99,98 | -40% | https://store.steampowered.com/app/2138330/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Hollow Knight — R$ 23,49 | original R$ 46,98 | -50% | https://store.steampowered.com/app/367520/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Resident Evil Requiem — R$ 170,43 | original R$ 299,00 | -43% | https://store.steampowered.com/app/3764200/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 
 == OBSERVAÇÕES ==
 - A lista principal cobre 42 jogos distintos; o mesmo jogo pode aparecer em mais de uma plataforma e/ou edição, por isso o número de registros é maior que o número de jogos. Não há duplicidade: cada registro é um preço diferente (outra plataforma ou outra edição).
 - Commandos: Origins (Switch 2) lança em 15/12/2026; preço BR ainda não publicado na eShop.
 - Gears of War: E-Day no Xbox: a página da Xbox Store não expõe o preço no HTML; o preço da Steam acima é a referência (mesmo jogo).
 - Edições sem URL verificada neste endpoint (conferir direto na PS Store se necessário): Ninja Gaiden 4 Standard, Dying Light: The Beast Standard, TopSpin 2K25 Deluxe.
-- Metacritic e menores preços históricos não vêm neste endpoint; usar a tabela de referência do prompt.
+- Metacritic, menor preço histórico e PT-BR de cada jogo vêm da tabela de referência deste endpoint (valores de 09/12/2026, do prompt v7). Se o preço atual for menor que o "menor" informado, é um novo menor histórico. Jogos sem esses dados na tabela mostram "—".
