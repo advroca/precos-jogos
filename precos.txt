@@ -1,7 +1,7 @@
 PREÇOS DE JOGOS — BRASIL (lojas oficiais)
-Consulta: 11/12/2026 07:09 (Brasília)
+Consulta: 11/12/2026 15:42 (Brasília)
 Fonte dos dados: ao vivo
-Última consulta completa bem-sucedida: 11/12/2026 07:09
+Última consulta completa bem-sucedida: 11/12/2026 15:42
 Falhas nesta consulta: nenhuma
 Lista principal: 42 jogos distintos — 55 registros (Nintendo 23, Steam 12, PS 20). Extras: 10 fixos + 9 especiais da Steam.
 
@@ -23,7 +23,7 @@ Lista principal: 42 jogos distintos — 55 registros (Nintendo 23, Steam 12, PS 
 [Switch 2] Mario Tennis Fever — R$ 389,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/mario-tennis-fever-switch-2/ | MC 76 | menor — | PT-BR: —
 [Switch 2] Rayman Legends Retold — R$ 199,99 | preço cheio | https://www.nintendo.com/pt-br/store/products/rayman-legends-retold-switch-2/ | MC 85 | menor — | PT-BR: —
 [Switch] Super Mario Maker 2 — R$ 329,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/super-mario-maker-2-switch/ | MC 88 | menor R$ 233,83 | PT-BR: —
-[Switch] Mega Man 11 — R$ 128,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/mega-man-11-switch/ | MC 80 | menor R$ 19,33 | PT-BR: sim
+[Switch] Mega Man 11 — R$ 19,33 | original R$ 128,90 | -85% | promoção até 02/01/2027 04:59 | https://www.nintendo.com/pt-br/store/products/mega-man-11-switch/ | MC 80 | menor R$ 19,33 | PT-BR: sim
 [Switch] Digimon Survive — R$ 299,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/digimon-survive-switch/ | MC 77 | menor R$ 47,98 | PT-BR: sim
 [Switch] ONE PIECE ODYSSEY DELUXE — R$ 299,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/one-piece-odyssey-deluxe-edition-switch/ | MC 73 | menor R$ 59,98 | PT-BR: sim
 [Switch] Mega Man X Legacy Collection — R$ 82,50 | preço cheio | https://www.nintendo.com/pt-br/store/products/mega-man-x-legacy-collection-switch/ | MC 84 | menor R$ 33,00 | PT-BR: —
@@ -82,13 +82,13 @@ Lista principal: 42 jogos distintos — 55 registros (Nintendo 23, Steam 12, PS 
 [Steam — promoções em destaque (fora da lista)]
 [PC (Steam)] Spyro™ Reignited Trilogy — R$ 21,99 | original R$ 219,90 | -90% | https://store.steampowered.com/app/996580/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Grand Theft Auto V Enhanced — R$ 74,95 | original R$ 149,90 | -50% | https://store.steampowered.com/app/3240220/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] Dying Light 2: Reloaded Edition — R$ 24,90 | original R$ 249,00 | -90% | https://store.steampowered.com/app/129576/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] ARMORED CORE™ VI FIRES OF RUBICON™ — R$ 128,95 | original R$ 257,90 | -50% | https://store.steampowered.com/app/1888160/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] ASTRONEER — R$ 8,89 | original R$ 88,90 | -90% | https://store.steampowered.com/app/361420/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Dying Light 2: Reloaded Edition — R$ 24,90 | original R$ 249,00 | -90% | https://store.steampowered.com/app/129576/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Resident Evil Requiem — R$ 170,43 | original R$ 299,00 | -43% | https://store.steampowered.com/app/3764200/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Assassin's Creed Valhalla — R$ 19,99 | original R$ 199,90 | -90% | https://store.steampowered.com/app/2208920/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] Dying Light 2: Stay Human Digital Extras Edition — R$ 29,00 | original R$ 290,00 | -90% | https://store.steampowered.com/app/1150220/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] ARMORED CORE™ VI FIRES OF RUBICON™ — R$ 128,95 | original R$ 257,90 | -50% | https://store.steampowered.com/app/1888160/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Project Zomboid — R$ 50,39 | original R$ 83,98 | -40% | https://store.steampowered.com/app/108600/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Red Dead Redemption — R$ 99,80 | original R$ 249,50 | -60% | https://store.steampowered.com/app/2668510/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 
 == OBSERVAÇÕES ==
 - A lista principal cobre 42 jogos distintos; o mesmo jogo pode aparecer em mais de uma plataforma e/ou edição, por isso o número de registros é maior que o número de jogos. Não há duplicidade: cada registro é um preço diferente (outra plataforma ou outra edição).

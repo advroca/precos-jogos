@@ -1,7 +1,7 @@
 PREÇOS DE JOGOS — BRASIL (lojas oficiais)
-Consulta: 11/12/2026 07:09 (Brasília)
+Consulta: 11/12/2026 15:42 (Brasília)
 Fonte dos dados: ao vivo
-Última consulta completa bem-sucedida: 11/12/2026 07:09
+Última consulta completa bem-sucedida: 11/12/2026 15:42
 Falhas nesta consulta: nenhuma
 Seção Nintendo eShop BR: 23 registros.
 
@@ -23,7 +23,7 @@ Seção Nintendo eShop BR: 23 registros.
 [Switch 2] Mario Tennis Fever — R$ 389,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/mario-tennis-fever-switch-2/ | MC 76 | menor — | PT-BR: —
 [Switch 2] Rayman Legends Retold — R$ 199,99 | preço cheio | https://www.nintendo.com/pt-br/store/products/rayman-legends-retold-switch-2/ | MC 85 | menor — | PT-BR: —
 [Switch] Super Mario Maker 2 — R$ 329,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/super-mario-maker-2-switch/ | MC 88 | menor R$ 233,83 | PT-BR: —
-[Switch] Mega Man 11 — R$ 128,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/mega-man-11-switch/ | MC 80 | menor R$ 19,33 | PT-BR: sim
+[Switch] Mega Man 11 — R$ 19,33 | original R$ 128,90 | -85% | promoção até 02/01/2027 04:59 | https://www.nintendo.com/pt-br/store/products/mega-man-11-switch/ | MC 80 | menor R$ 19,33 | PT-BR: sim
 [Switch] Digimon Survive — R$ 299,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/digimon-survive-switch/ | MC 77 | menor R$ 47,98 | PT-BR: sim
 [Switch] ONE PIECE ODYSSEY DELUXE — R$ 299,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/one-piece-odyssey-deluxe-edition-switch/ | MC 73 | menor R$ 59,98 | PT-BR: sim
 [Switch] Mega Man X Legacy Collection — R$ 82,50 | preço cheio | https://www.nintendo.com/pt-br/store/products/mega-man-x-legacy-collection-switch/ | MC 84 | menor R$ 33,00 | PT-BR: —
