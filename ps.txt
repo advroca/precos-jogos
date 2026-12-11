@@ -1,13 +1,13 @@
 PREÇOS DE JOGOS — BRASIL (lojas oficiais)
-Consulta: 10/12/2026 15:48 (Brasília)
+Consulta: 11/12/2026 07:09 (Brasília)
 Fonte dos dados: ao vivo
-Última consulta completa bem-sucedida: 10/12/2026 15:48
+Última consulta completa bem-sucedida: 11/12/2026 07:09
 Falhas nesta consulta: nenhuma
 Seção PlayStation Store BR: 20 registros.
 
 == PLAYSTATION STORE BR ==
 [PS5] The Blood of Dawnwalker (Padrão) — R$ 399,90 | preço cheio | https://store.playstation.com/pt-br/product/EP0700-PPSA28000_00-DAWNWALKER00GAME | MC 83 | menor R$ 319,92 | PT-BR: —
-[PS5] The Blood of Dawnwalker (Edição Eclipse) — R$ 455,90 | preço cheio | https://store.playstation.com/pt-br/product/EP0700-PPSA28000_00-DAWNWALKER000DLX | MC 83 | menor — | PT-BR: —
+[PS5] The Blood of Dawnwalker (Edição Eclipse) — R$ 364,72 | original R$ 455,90 | -20% | promoção até 15/12/2026 04:59 | https://store.playstation.com/pt-br/product/EP0700-PPSA28000_00-DAWNWALKER000DLX | MC 83 | menor — | PT-BR: —
 [PS5] A Plague Tale: Requiem — R$ 299,90 | preço cheio | https://store.playstation.com/pt-br/concept/10002255 | MC 85 | menor — | PT-BR: —
 [PS5] Resonance: A Plague Tale Legacy — R$ 339,90 | preço cheio | https://store.playstation.com/pt-br/product/EP4133-PPSA30601_00-RESONANCEAPLAGUE | MC 84 | menor — | PT-BR: —
 [PS4/PS5] NieR Replicant ver.1.22474487139... — R$ 99,96 | original R$ 249,90 | -60% | promoção até 22/12/2026 04:59 | https://store.playstation.com/pt-br/product/UP0082-CUSA18774_00-0000000000000000/ | MC 83 | menor R$ 99,96 | PT-BR: —
