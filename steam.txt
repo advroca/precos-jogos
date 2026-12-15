@@ -1,7 +1,7 @@
 PREÇOS DE JOGOS — BRASIL (lojas oficiais)
-Consulta: 15/12/2026 07:17 (Brasília)
+Consulta: 15/12/2026 15:39 (Brasília)
 Fonte dos dados: ao vivo
-Última consulta completa bem-sucedida: 15/12/2026 07:17
+Última consulta completa bem-sucedida: 15/12/2026 15:39
 Falhas nesta consulta: nenhuma
 Seção Steam BR: 12 registros.
 
@@ -14,10 +14,10 @@ Seção Steam BR: 12 registros.
 [PC] Call of Duty®: Modern Warfare® 4 — R$ 299,00 | preço cheio | https://store.steampowered.com/app/4435490/?cc=br&l=brazilian | MC 84 | menor R$ 254,15 | PT-BR: sim
 [PC] Gears of War: E-Day — R$ 299,00 | preço cheio | https://store.steampowered.com/app/3010850/?cc=br&l=brazilian | MC 83 | menor R$ 209,30 | PT-BR: sim
 [PC] Resonance: A Plague Tale Legacy — R$ 179,99 | preço cheio | https://store.steampowered.com/app/2713000/?cc=br&l=brazilian | MC 84 | menor R$ 142,18 | PT-BR: —
-[PC] Commandos: Origins — R$ 131,40 | original R$ 219,00 | -40% | promoção até 17 de dezembro | https://store.steampowered.com/app/1479730/?cc=br&l=brazilian | MC 71 | menor R$ 131,40 | PT-BR: só interface e legendas
+[PC] Commandos: Origins — R$ 131,40 | original R$ 219,00 | -40% | https://store.steampowered.com/app/1479730/?cc=br&l=brazilian | MC 71 | menor R$ 131,40 | PT-BR: só interface e legendas
 [PC] Commandos 2: Men of Courage — R$ 19,00 | preço cheio | https://store.steampowered.com/app/6830/?cc=br&l=brazilian | MC 87 | menor R$ 8,55 | PT-BR: sem PT-BR oficial
 [PC] inKONBINI: One Store. Many Stories — R$ 62,00 | preço cheio | https://store.steampowered.com/app/2723430/?cc=br&l=brazilian | MC 78 | menor R$ 48,98 | PT-BR: sim
-[PC] Mega Man 11 — R$ 19,35 | original R$ 129,00 | -85% | promoção até 17 de dezembro | https://store.steampowered.com/app/742300/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC] Mega Man 11 — R$ 19,35 | original R$ 129,00 | -85% | https://store.steampowered.com/app/742300/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 
 == OBSERVAÇÕES ==
 - A lista principal cobre 42 jogos distintos; o mesmo jogo pode aparecer em mais de uma plataforma e/ou edição, por isso o número de registros é maior que o número de jogos. Não há duplicidade: cada registro é um preço diferente (outra plataforma ou outra edição).
