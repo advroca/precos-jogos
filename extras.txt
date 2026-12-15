@@ -1,9 +1,9 @@
 PREÇOS DE JOGOS — BRASIL (lojas oficiais)
-Consulta: 14/12/2026 15:51 (Brasília)
+Consulta: 15/12/2026 07:17 (Brasília)
 Fonte dos dados: ao vivo
-Última consulta completa bem-sucedida: 14/12/2026 15:51
+Última consulta completa bem-sucedida: 15/12/2026 07:17
 Falhas nesta consulta: nenhuma
-Seção Extras: 10 fixos + 7 especiais da Steam.
+Seção Extras: 10 fixos + 8 especiais da Steam.
 
 == EXTRAS — JOGOS FORA DA LISTA (para achar promoções) ==
 [Nintendo Switch — extras]
@@ -16,14 +16,15 @@ Seção Extras: 10 fixos + 7 especiais da Steam.
 [PlayStation — extras]
 [PS5] Devil May Cry 5 Special Edition — R$ 41,22 | original R$ 164,90 | -75% | promoção até 22/12/2026 04:59 | https://store.playstation.com/pt-br/product/UP0102-PPSA01442_00-DMC5SE0000000001 | MC — | menor — | PT-BR: —
 [PS5] Street Fighter 6 — R$ 109,75 | original R$ 219,50 | -50% | promoção até 22/12/2026 04:59 | https://store.playstation.com/pt-br/concept/10001615 | MC — | menor — | PT-BR: —
-[PS4/PS5] LEGO DC Super-Villains — R$ 22,99 | original R$ 229,99 | -90% | promoção até 15/12/2026 04:59 | https://store.playstation.com/pt-br/product/UP1018-CUSA11542_00-LEGODCVILLAINS00 | MC — | menor — | PT-BR: —
-[PS4/PS5] LEGO Marvel Super Heroes — R$ 19,99 | original R$ 79,99 | -75% | promoção até 15/12/2026 04:59 | https://store.playstation.com/pt-br/product/UP1018-CUSA00083_00-LEGOMARVEL000000 | MC — | menor — | PT-BR: —
+[PS4/PS5] LEGO DC Super-Villains — R$ 229,99 | preço cheio | https://store.playstation.com/pt-br/product/UP1018-CUSA11542_00-LEGODCVILLAINS00 | MC — | menor — | PT-BR: —
+[PS4/PS5] LEGO Marvel Super Heroes — R$ 79,99 | preço cheio | https://store.playstation.com/pt-br/product/UP1018-CUSA00083_00-LEGOMARVEL000000 | MC — | menor — | PT-BR: —
 [Steam — promoções em destaque (fora da lista)]
 [PC (Steam)] Grand Theft Auto V Enhanced — R$ 74,95 | original R$ 149,90 | -50% | https://store.steampowered.com/app/3240220/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Resident Evil Requiem — R$ 170,43 | original R$ 299,00 | -43% | https://store.steampowered.com/app/3764200/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Dying Light 2: Reloaded Edition — R$ 24,90 | original R$ 249,00 | -90% | https://store.steampowered.com/app/129576/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] ASTRONEER — R$ 8,89 | original R$ 88,90 | -90% | https://store.steampowered.com/app/361420/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Spyro™ Reignited Trilogy — R$ 21,99 | original R$ 219,90 | -90% | https://store.steampowered.com/app/996580/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] Dying Light 2: Reloaded Edition — R$ 24,90 | original R$ 249,00 | -90% | https://store.steampowered.com/app/129576/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] Resident Evil Requiem — R$ 170,43 | original R$ 299,00 | -43% | https://store.steampowered.com/app/3764200/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] ICARUS — R$ 10,99 | original R$ 109,90 | -90% | https://store.steampowered.com/app/1149460/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Assassin's Creed Valhalla — R$ 19,99 | original R$ 199,90 | -90% | https://store.steampowered.com/app/2208920/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Red Dead Redemption — R$ 99,80 | original R$ 249,50 | -60% | https://store.steampowered.com/app/2668510/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 

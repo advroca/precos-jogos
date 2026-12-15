@@ -1,7 +1,7 @@
 PREÇOS DE JOGOS — BRASIL (lojas oficiais)
-Consulta: 14/12/2026 15:51 (Brasília)
+Consulta: 15/12/2026 07:17 (Brasília)
 Fonte dos dados: ao vivo
-Última consulta completa bem-sucedida: 14/12/2026 15:51
+Última consulta completa bem-sucedida: 15/12/2026 07:17
 Falhas nesta consulta: nenhuma
 Seção Nintendo eShop BR: 23 registros.
 
@@ -9,7 +9,7 @@ Seção Nintendo eShop BR: 23 registros.
 [Switch] Life is Strange: Arcadia Bay Collection — R$ 214,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/life-is-strange-arcadia-bay-collection-switch/ | MC 66 | menor — | PT-BR: —
 [Switch] Pikmin 4 — R$ 389,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/pikmin-4-switch/ | MC 83 | menor — | PT-BR: —
 [Switch 2] Metaphor: ReFantazio — R$ 167,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/metaphor-refantazio-switch-2/ | MC 83 | menor — | PT-BR: —
-[Switch 2] Hela — R$ 101,99 | original R$ 119,99 | -15% | promoção até 15/12/2026 06:59 | https://www.nintendo.com/pt-br/store/products/hela-of-mice-and-magic-switch-2/ | MC 83 | menor — | PT-BR: —
+[Switch 2] Hela — R$ 119,99 | preço cheio | https://www.nintendo.com/pt-br/store/products/hela-of-mice-and-magic-switch-2/ | MC 83 | menor — | PT-BR: —
 [Switch] TIEBREAK: Official Game of the ATP and WTA — R$ 264,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/tiebreak-grand-slam-edition-switch/ | MC 62 | menor — | PT-BR: —
 [Switch 2] Split Fiction — R$ 249,00 | preço cheio | https://www.nintendo.com/pt-br/store/products/split-fiction-switch-2/ | MC 88 | menor R$ 149,40 | PT-BR: —
 [Switch 2] Yoshi and the Mysterious Book — R$ 329,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/yoshi-and-the-mysterious-book-switch-2/ | MC 80 | menor — | PT-BR: —
