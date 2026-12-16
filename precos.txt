@@ -1,9 +1,9 @@
 PREÇOS DE JOGOS — BRASIL (lojas oficiais)
-Consulta: 15/12/2026 15:39 (Brasília)
+Consulta: 16/12/2026 06:21 (Brasília)
 Fonte dos dados: ao vivo
-Última consulta completa bem-sucedida: ainda nenhuma
-Falhas nesta consulta: PlayStation (ver linhas ERRO e/ou dados em cache abaixo)
-Lista principal: 42 jogos distintos — 55 registros (Nintendo 23, Steam 12, PS 20). Extras: 10 fixos + 8 especiais da Steam.
+Última consulta completa bem-sucedida: 16/12/2026 06:21
+Falhas nesta consulta: nenhuma
+Lista principal: 42 jogos distintos — 55 registros (Nintendo 23, Steam 12, PS 20). Extras: 10 fixos + 10 especiais da Steam.
 
 == NINTENDO eSHOP BR ==
 [Switch] Life is Strange: Arcadia Bay Collection — R$ 214,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/life-is-strange-arcadia-bay-collection-switch/ | MC 66 | menor — | PT-BR: —
@@ -40,7 +40,7 @@ Lista principal: 42 jogos distintos — 55 registros (Nintendo 23, Steam 12, PS 
 [PC] Gears of War: E-Day — R$ 299,00 | preço cheio | https://store.steampowered.com/app/3010850/?cc=br&l=brazilian | MC 83 | menor R$ 209,30 | PT-BR: sim
 [PC] Resonance: A Plague Tale Legacy — R$ 179,99 | preço cheio | https://store.steampowered.com/app/2713000/?cc=br&l=brazilian | MC 84 | menor R$ 142,18 | PT-BR: —
 [PC] Commandos: Origins — R$ 131,40 | original R$ 219,00 | -40% | https://store.steampowered.com/app/1479730/?cc=br&l=brazilian | MC 71 | menor R$ 131,40 | PT-BR: só interface e legendas
-[PC] Commandos 2: Men of Courage (2001) — R$ 19,00 | preço cheio | https://store.steampowered.com/app/6830/?cc=br&l=brazilian | MC 87 | menor R$ 8,55 | PT-BR: sem PT-BR oficial
+[PC] Commandos 2: Men of Courage — R$ 19,00 | preço cheio | https://store.steampowered.com/app/6830/?cc=br&l=brazilian | MC 87 | menor R$ 8,55 | PT-BR: sem PT-BR oficial
 [PC] inKONBINI: One Store. Many Stories — R$ 62,00 | preço cheio | https://store.steampowered.com/app/2723430/?cc=br&l=brazilian | MC 78 | menor R$ 48,98 | PT-BR: sim
 [PC] Mega Man 11 — R$ 19,35 | original R$ 129,00 | -85% | https://store.steampowered.com/app/742300/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 
@@ -62,7 +62,7 @@ Lista principal: 42 jogos distintos — 55 registros (Nintendo 23, Steam 12, PS 
 [PS5] Tennis Elbow 4 — R$ 104,90 | preço cheio | https://store.playstation.com/pt-br/product/EP5374-CUSA49952_00-0125272499443437 | MC — | menor — | PT-BR: —
 [PS5] Dying Light: The Beast (Deluxe) — R$ 364,90 | preço cheio | https://store.playstation.com/pt-br/product/UP3050-PPSA24002_00-DLTBDELUXE000000 | MC 78 | menor R$ 182,45 | PT-BR: —
 [PS5] Dying Light 2: Stay Human (Reloaded) — R$ 264,90 | preço cheio | https://store.playstation.com/pt-br/product/UP3050-PPSA02261_00-DL2GAME0000000US | MC 76 | menor R$ 52,98 | PT-BR: —
-[PS5] Ninja Gaiden 4 (Deluxe) — ERRO: página vazia ou sem resposta
+[PS5] Ninja Gaiden 4 (Deluxe) — R$ 374,00 | preço cheio | https://store.playstation.com/pt-br/product/UP6312-PPSA25258_00-0798186762418504 | MC 79 | menor R$ 187,00 | PT-BR: —
 [PS5] Call of Duty: Modern Warfare 4 — R$ 349,90 | preço cheio | https://store.playstation.com/pt-br/concept/10001130/ | MC 83 | menor R$ 297,41 | PT-BR: —
 [PS5] inKONBINI: One Store. Many Stories — R$ 77,00 | preço cheio | https://store.playstation.com/pt-br/concept/10011644 | MC — | menor — | PT-BR: —
 
@@ -81,13 +81,15 @@ Lista principal: 42 jogos distintos — 55 registros (Nintendo 23, Steam 12, PS 
 [PS4/PS5] LEGO Marvel Super Heroes — R$ 79,99 | preço cheio | https://store.playstation.com/pt-br/product/UP1018-CUSA00083_00-LEGOMARVEL000000 | MC — | menor — | PT-BR: —
 [Steam — promoções em destaque (fora da lista)]
 [PC (Steam)] Grand Theft Auto V Enhanced — R$ 74,95 | original R$ 149,90 | -50% | https://store.steampowered.com/app/3240220/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] ICARUS — R$ 10,99 | original R$ 109,90 | -90% | https://store.steampowered.com/app/1149460/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] Dying Light 2: Reloaded Edition — R$ 24,90 | original R$ 249,00 | -90% | https://store.steampowered.com/app/129576/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Resident Evil Requiem — R$ 170,43 | original R$ 299,00 | -43% | https://store.steampowered.com/app/3764200/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] ASTRONEER — R$ 8,89 | original R$ 88,90 | -90% | https://store.steampowered.com/app/361420/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Dying Light 2: Reloaded Edition — R$ 24,90 | original R$ 249,00 | -90% | https://store.steampowered.com/app/129576/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] ICARUS — R$ 10,99 | original R$ 109,90 | -90% | https://store.steampowered.com/app/1149460/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Red Dead Redemption — R$ 99,80 | original R$ 249,50 | -60% | https://store.steampowered.com/app/2668510/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] Assassin's Creed Valhalla — R$ 19,99 | original R$ 199,90 | -90% | https://store.steampowered.com/app/2208920/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] ASTRONEER — R$ 8,89 | original R$ 88,90 | -90% | https://store.steampowered.com/app/361420/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] 007 First Light — R$ 169,95 | original R$ 339,90 | -50% | https://store.steampowered.com/app/3768760/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Spyro™ Reignited Trilogy — R$ 21,99 | original R$ 219,90 | -90% | https://store.steampowered.com/app/996580/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Assassin's Creed Valhalla — R$ 19,99 | original R$ 199,90 | -90% | https://store.steampowered.com/app/2208920/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] ARMORED CORE™ VI FIRES OF RUBICON™ — R$ 128,95 | original R$ 257,90 | -50% | https://store.steampowered.com/app/1888160/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 
 == OBSERVAÇÕES ==
 - A lista principal cobre 42 jogos distintos; o mesmo jogo pode aparecer em mais de uma plataforma e/ou edição, por isso o número de registros é maior que o número de jogos. Não há duplicidade: cada registro é um preço diferente (outra plataforma ou outra edição).
