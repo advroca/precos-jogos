@@ -1,7 +1,7 @@
 PREÇOS DE JOGOS — BRASIL (lojas oficiais)
-Consulta: 17/12/2026 14:57 (Brasília)
+Consulta: 18/12/2026 06:12 (Brasília)
 Fonte dos dados: ao vivo
-Última consulta completa bem-sucedida: 17/12/2026 14:57
+Última consulta completa bem-sucedida: 18/12/2026 06:12
 Falhas nesta consulta: nenhuma
 Seção PlayStation Store BR: 20 registros.
 
@@ -18,7 +18,7 @@ Seção PlayStation Store BR: 20 registros.
 [PS5] LEGO Batman: O Legado do Cavaleiro das Trevas (Padrão) — R$ 299,90 | preço cheio | https://store.playstation.com/pt-br/product/UP1018-PPSA16833_00-LEGOBATMAN000000 | MC 83 | menor R$ 209,93 | PT-BR: —
 [PS5] LEGO Batman: O Legado do Cavaleiro das Trevas (Deluxe) — R$ 399,90 | preço cheio | https://store.playstation.com/pt-br/product/UP1018-PPSA16833_00-LEGOBATMANDLXEDT | MC 83 | menor — | PT-BR: —
 [PS5] NBA 2K26 — R$ 399,90 | preço cheio | https://store.playstation.com/pt-br/product/UP1001-PPSA28420_00-NBA2K26000000000 | MC 82 | menor — | PT-BR: —
-[PS5] NBA 2K27 — R$ 349,00 | preço cheio | https://store.playstation.com/pt-br/product/UP1001-PPSA35889_00-NBA2K27000000000/ | MC 78 | menor R$ 157,05 | PT-BR: —
+[PS5] NBA 2K27 — R$ 139,60 | original R$ 349,00 | -60% | promoção até 09/01/2027 04:59 | https://store.playstation.com/pt-br/product/UP1001-PPSA35889_00-NBA2K27000000000/ | MC 78 | menor R$ 157,05 | PT-BR: —
 [PS5] TopSpin 2K25 (Cross-Gen) — R$ 99,90 | preço cheio | https://store.playstation.com/pt-br/product/UP1001-PPSA06898_00-TS2K25CROSSGENED | MC 76 | menor R$ 74,92 | PT-BR: —
 [PS5] Tennis Elbow 4 — R$ 104,90 | preço cheio | https://store.playstation.com/pt-br/product/EP5374-CUSA49952_00-0125272499443437 | MC — | menor — | PT-BR: —
 [PS5] Dying Light: The Beast (Deluxe) — R$ 364,90 | preço cheio | https://store.playstation.com/pt-br/product/UP3050-PPSA24002_00-DLTBDELUXE000000 | MC 78 | menor R$ 182,45 | PT-BR: —
