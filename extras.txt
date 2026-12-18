@@ -1,7 +1,7 @@
 PREÇOS DE JOGOS — BRASIL (lojas oficiais)
-Consulta: 18/12/2026 06:12 (Brasília)
+Consulta: 18/12/2026 14:55 (Brasília)
 Fonte dos dados: ao vivo
-Última consulta completa bem-sucedida: 18/12/2026 06:12
+Última consulta completa bem-sucedida: 18/12/2026 14:55
 Falhas nesta consulta: nenhuma
 Seção Extras: 10 fixos + 8 especiais da Steam.
 
@@ -21,12 +21,12 @@ Seção Extras: 10 fixos + 8 especiais da Steam.
 [Steam — promoções em destaque (fora da lista)]
 [PC (Steam)] Red Dead Redemption 2 — R$ 74,97 | original R$ 299,88 | -75% | https://store.steampowered.com/app/1174180/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Cyberpunk 2077 — R$ 59,97 | original R$ 199,90 | -70% | https://store.steampowered.com/app/1091500/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] iRacing — R$ 14,51 | original R$ 36,27 | -60% | https://store.steampowered.com/app/266410/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Grand Theft Auto V Enhanced — R$ 74,95 | original R$ 149,90 | -50% | https://store.steampowered.com/app/3240220/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] Resident Evil Requiem — R$ 170,43 | original R$ 299,00 | -43% | https://store.steampowered.com/app/3764200/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] Yakuza Kiwami — R$ 9,09 | original R$ 90,90 | -90% | https://store.steampowered.com/app/3717330/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] iRacing — R$ 14,51 | original R$ 36,27 | -60% | https://store.steampowered.com/app/266410/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Grand Theft Auto V Enhanced — R$ 74,95 | original R$ 149,90 | -50% | https://store.steampowered.com/app/3240220/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Sekiro™: Shadows Die Twice - GOTY Edition — R$ 137,00 | original R$ 274,00 | -50% | https://store.steampowered.com/app/814380/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Yakuza Kiwami — R$ 9,09 | original R$ 90,90 | -90% | https://store.steampowered.com/app/3717330/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] God of War Ragnarök — R$ 149,94 | original R$ 249,90 | -40% | https://store.steampowered.com/app/2322010/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] It Takes Two — R$ 39,80 | original R$ 199,00 | -80% | https://store.steampowered.com/app/1426210/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 
 == OBSERVAÇÕES ==
 - A lista principal cobre 42 jogos distintos; o mesmo jogo pode aparecer em mais de uma plataforma e/ou edição, por isso o número de registros é maior que o número de jogos. Não há duplicidade: cada registro é um preço diferente (outra plataforma ou outra edição).
