@@ -1,19 +1,19 @@
 PREÇOS DE JOGOS — BRASIL (lojas oficiais)
-Consulta: 21/12/2026 06:27 (Brasília)
+Consulta: 21/12/2026 15:01 (Brasília)
 Fonte dos dados: ao vivo
-Última consulta completa bem-sucedida: 21/12/2026 06:27
+Última consulta completa bem-sucedida: 21/12/2026 15:01
 Falhas nesta consulta: nenhuma
 Lista principal: 42 jogos distintos — 55 registros (Nintendo 23, Steam 12, PS 20). Extras: 10 fixos + 8 especiais da Steam.
 
 == NINTENDO eSHOP BR ==
-[Switch] Life is Strange: Arcadia Bay Collection — R$ 214,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/life-is-strange-arcadia-bay-collection-switch/ | MC 66 | menor — | PT-BR: —
+[Switch] Life is Strange: Arcadia Bay Collection — R$ 42,98 | original R$ 214,90 | -80% | promoção até 04/01/2027 04:59 | https://www.nintendo.com/pt-br/store/products/life-is-strange-arcadia-bay-collection-switch/ | MC 66 | menor — | PT-BR: —
 [Switch] Pikmin 4 — R$ 389,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/pikmin-4-switch/ | MC 83 | menor — | PT-BR: —
 [Switch 2] Metaphor: ReFantazio — R$ 167,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/metaphor-refantazio-switch-2/ | MC 83 | menor — | PT-BR: —
 [Switch 2] Hela — R$ 119,99 | preço cheio | https://www.nintendo.com/pt-br/store/products/hela-of-mice-and-magic-switch-2/ | MC 83 | menor — | PT-BR: —
 [Switch] TIEBREAK: Official Game of the ATP and WTA — R$ 264,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/tiebreak-grand-slam-edition-switch/ | MC 62 | menor — | PT-BR: —
 [Switch 2] Split Fiction — R$ 249,00 | preço cheio | https://www.nintendo.com/pt-br/store/products/split-fiction-switch-2/ | MC 88 | menor R$ 149,40 | PT-BR: —
 [Switch 2] Yoshi and the Mysterious Book — R$ 329,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/yoshi-and-the-mysterious-book-switch-2/ | MC 80 | menor — | PT-BR: —
-[Switch 2] Ys X: Proud Nordics (Padrão) — R$ 369,99 | preço cheio | https://www.nintendo.com/pt-br/store/products/ys-x-proud-nordics-switch-2/ | MC 83 | menor — | PT-BR: —
+[Switch 2] Ys X: Proud Nordics (Padrão) — R$ 295,99 | original R$ 369,99 | -20% | promoção até 04/01/2027 04:59 | https://www.nintendo.com/pt-br/store/products/ys-x-proud-nordics-switch-2/ | MC 83 | menor — | PT-BR: —
 [Switch 2] Ys X: Proud Nordics (Deluxe) — R$ 524,99 | preço cheio | https://www.nintendo.com/pt-br/store/products/ys-x-proud-nordics-switch-2/ | MC 83 | menor — | PT-BR: —
 [Switch 2] Ys X: Proud Nordics (Ultimate) — R$ 829,99 | preço cheio | https://www.nintendo.com/pt-br/store/products/ys-x-proud-nordics-switch-2/ | MC 83 | menor — | PT-BR: —
 [Switch 2] Ys VIII: Lacrimosa of Dana — R$ 209,99 | preço cheio | pré-venda ainda não aberta | https://www.nintendo.com/pt-br/store/products/ys-viii-lacrimosa-of-dana-switch-2/ | MC 82 | menor — | PT-BR: —
@@ -72,22 +72,22 @@ Lista principal: 42 jogos distintos — 55 registros (Nintendo 23, Steam 12, PS 
 [Switch] Batman: Arkham Trilogy — R$ 98,96 | original R$ 299,90 | -67% | promoção até 31/12/2026 04:59 | https://www.nintendo.com/pt-br/store/products/batman-arkham-trilogy-switch/ | MC — | menor — | PT-BR: —
 [Switch] LEGO DC Super-Villains — R$ 299,99 | preço cheio | https://www.nintendo.com/pt-br/store/products/lego-dc-super-villains-switch/ | MC — | menor — | PT-BR: —
 [Switch] LEGO Marvel Super Heroes — R$ 29,99 | original R$ 199,99 | -85% | promoção até 31/12/2026 04:59 | https://www.nintendo.com/pt-br/store/products/lego-marvel-super-heroes-switch/ | MC — | menor — | PT-BR: —
-[Switch] Hollow Knight — R$ 27,99 | preço cheio | https://www.nintendo.com/pt-br/store/products/hollow-knight-switch/ | MC — | menor — | PT-BR: —
-[Switch] Hollow Knight: Silksong — R$ 59,99 | preço cheio | https://www.nintendo.com/pt-br/store/products/hollow-knight-silksong-switch/ | MC — | menor — | PT-BR: —
+[Switch] Hollow Knight — R$ 13,99 | original R$ 27,99 | -50% | promoção até 04/01/2027 04:59 | https://www.nintendo.com/pt-br/store/products/hollow-knight-switch/ | MC — | menor — | PT-BR: —
+[Switch] Hollow Knight: Silksong — R$ 44,99 | original R$ 59,99 | -25% | promoção até 04/01/2027 04:59 | https://www.nintendo.com/pt-br/store/products/hollow-knight-silksong-switch/ | MC — | menor — | PT-BR: —
 [PlayStation — extras]
 [PS5] Devil May Cry 5 Special Edition — R$ 41,22 | original R$ 164,90 | -75% | promoção até 22/12/2026 04:59 | https://store.playstation.com/pt-br/product/UP0102-PPSA01442_00-DMC5SE0000000001 | MC — | menor — | PT-BR: —
 [PS5] Street Fighter 6 — R$ 109,75 | original R$ 219,50 | -50% | promoção até 22/12/2026 04:59 | https://store.playstation.com/pt-br/concept/10001615 | MC — | menor — | PT-BR: —
 [PS4/PS5] LEGO DC Super-Villains — R$ 229,99 | preço cheio | https://store.playstation.com/pt-br/product/UP1018-CUSA11542_00-LEGODCVILLAINS00 | MC — | menor — | PT-BR: —
 [PS4/PS5] LEGO Marvel Super Heroes — R$ 79,99 | preço cheio | https://store.playstation.com/pt-br/product/UP1018-CUSA00083_00-LEGOMARVEL000000 | MC — | menor — | PT-BR: —
 [Steam — promoções em destaque (fora da lista)]
-[PC (Steam)] iRacing — R$ 14,51 | original R$ 36,27 | -60% | https://store.steampowered.com/app/266410/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] iRacing — R$ 14,51 | original R$ 36,27 | -60% | https://store.steampowered.com/app/266410/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] iRacing — R$ 14,51 | original R$ 36,27 | -60% | https://store.steampowered.com/app/266410/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Red Dead Redemption 2 — R$ 74,97 | original R$ 299,88 | -75% | https://store.steampowered.com/app/1174180/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] It Takes Two — R$ 39,80 | original R$ 199,00 | -80% | https://store.steampowered.com/app/1426210/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Grand Theft Auto V Enhanced — R$ 74,95 | original R$ 149,90 | -50% | https://store.steampowered.com/app/3240220/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Grand Theft Auto V Enhanced — R$ 74,95 | original R$ 149,90 | -50% | https://store.steampowered.com/app/3240220/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Cyberpunk 2077 — R$ 59,97 | original R$ 199,90 | -70% | https://store.steampowered.com/app/1091500/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] Grand Theft Auto V Enhanced — R$ 74,95 | original R$ 149,90 | -50% | https://store.steampowered.com/app/3240220/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] Grand Theft Auto V Enhanced — R$ 74,95 | original R$ 149,90 | -50% | https://store.steampowered.com/app/3240220/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] It Takes Two — R$ 39,80 | original R$ 199,00 | -80% | https://store.steampowered.com/app/1426210/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Sekiro™: Shadows Die Twice - GOTY Edition — R$ 137,00 | original R$ 274,00 | -50% | https://store.steampowered.com/app/814380/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Sea of Thieves: 2026 Edition — R$ 27,49 | original R$ 109,96 | -75% | https://store.steampowered.com/app/1172620/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Ghost of Tsushima VERSÃO DO DIRETOR — R$ 124,95 | original R$ 249,90 | -50% | https://store.steampowered.com/app/2215430/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 
 == OBSERVAÇÕES ==
 - A lista principal cobre 42 jogos distintos; o mesmo jogo pode aparecer em mais de uma plataforma e/ou edição, por isso o número de registros é maior que o número de jogos. Não há duplicidade: cada registro é um preço diferente (outra plataforma ou outra edição).
