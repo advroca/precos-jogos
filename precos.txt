@@ -1,8 +1,8 @@
 PREÇOS DE JOGOS — BRASIL (lojas oficiais)
-Consulta: 22/12/2026 06:13 (Brasília)
+Consulta: 22/12/2026 15:03 (Brasília)
 Fonte dos dados: ao vivo
-Última consulta completa bem-sucedida: 22/12/2026 06:13
-Falhas nesta consulta: nenhuma
+Última consulta completa bem-sucedida: ainda nenhuma
+Falhas nesta consulta: Extras PlayStation (ver linhas ERRO e/ou dados em cache abaixo)
 Lista principal: 42 jogos distintos — 55 registros (Nintendo 23, Steam 12, PS 20). Extras: 10 fixos + 8 especiais da Steam.
 
 == NINTENDO eSHOP BR ==
@@ -39,10 +39,10 @@ Lista principal: 42 jogos distintos — 55 registros (Nintendo 23, Steam 12, PS 
 [PC] Call of Duty®: Modern Warfare® 4 — R$ 209,30 | original R$ 299,00 | -30% | promoção até 4 de janeiro | https://store.steampowered.com/app/4435490/?cc=br&l=brazilian | MC 84 | menor R$ 254,15 | PT-BR: sim
 [PC] Gears of War: E-Day — R$ 209,30 | original R$ 299,00 | -30% | promoção até 4 de janeiro | https://store.steampowered.com/app/3010850/?cc=br&l=brazilian | MC 83 | menor R$ 209,30 | PT-BR: sim
 [PC] Resonance: A Plague Tale Legacy — R$ 134,99 | original R$ 179,99 | -25% | promoção até 4 de janeiro | https://store.steampowered.com/app/2713000/?cc=br&l=brazilian | MC 84 | menor R$ 142,18 | PT-BR: —
-[PC] Commandos: Origins — R$ 131,40 | original R$ 219,00 | -40% | promoção até 4 de janeiro | https://store.steampowered.com/app/1479730/?cc=br&l=brazilian | MC 71 | menor R$ 131,40 | PT-BR: só interface e legendas
+[PC] Commandos: Origins — R$ 131,40 | original R$ 219,00 | -40% | https://store.steampowered.com/app/1479730/?cc=br&l=brazilian | MC 71 | menor R$ 131,40 | PT-BR: só interface e legendas
 [PC] Commandos 2: Men of Courage — R$ 8,55 | original R$ 19,00 | -55% | promoção até 4 de janeiro | https://store.steampowered.com/app/6830/?cc=br&l=brazilian | MC 87 | menor R$ 8,55 | PT-BR: sem PT-BR oficial
 [PC] inKONBINI: One Store. Many Stories — R$ 46,50 | original R$ 62,00 | -25% | promoção até 4 de janeiro | https://store.steampowered.com/app/2723430/?cc=br&l=brazilian | MC 78 | menor R$ 48,98 | PT-BR: sim
-[PC] Mega Man 11 — R$ 19,35 | original R$ 129,00 | -85% | promoção até 4 de janeiro | https://store.steampowered.com/app/742300/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC] Mega Man 11 — R$ 19,35 | original R$ 129,00 | -85% | https://store.steampowered.com/app/742300/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 
 == PLAYSTATION STORE BR ==
 [PS5] The Blood of Dawnwalker (Padrão) — R$ 319,92 | original R$ 399,90 | -20% | promoção até 09/01/2027 04:59 | https://store.playstation.com/pt-br/product/EP0700-PPSA28000_00-DAWNWALKER00GAME | MC 83 | menor R$ 319,92 | PT-BR: —
@@ -76,18 +76,18 @@ Lista principal: 42 jogos distintos — 55 registros (Nintendo 23, Steam 12, PS 
 [Switch] Hollow Knight: Silksong — R$ 44,99 | original R$ 59,99 | -25% | promoção até 04/01/2027 04:59 | https://www.nintendo.com/pt-br/store/products/hollow-knight-silksong-switch/ | MC — | menor — | PT-BR: —
 [PlayStation — extras]
 [PS5] Devil May Cry 5 Special Edition — R$ 164,90 | preço cheio | https://store.playstation.com/pt-br/product/UP0102-PPSA01442_00-DMC5SE0000000001 | MC — | menor — | PT-BR: —
-[PS5] Street Fighter 6 — R$ 219,50 | preço cheio | https://store.playstation.com/pt-br/concept/10001615 | MC — | menor — | PT-BR: —
-[PS4/PS5] LEGO DC Super-Villains — R$ 229,99 | preço cheio | https://store.playstation.com/pt-br/product/UP1018-CUSA11542_00-LEGODCVILLAINS00 | MC — | menor — | PT-BR: —
-[PS4/PS5] LEGO Marvel Super Heroes — R$ 79,99 | preço cheio | https://store.playstation.com/pt-br/product/UP1018-CUSA00083_00-LEGOMARVEL000000 | MC — | menor — | PT-BR: —
+[PS5] Street Fighter 6 — ERRO: página vazia ou sem resposta
+[PS4/PS5] LEGO DC Super-Villains — ERRO: página vazia ou sem resposta
+[PS4/PS5] LEGO Marvel Super Heroes — ERRO: página vazia ou sem resposta
 [Steam — promoções em destaque (fora da lista)]
 [PC (Steam)] Red Dead Redemption 2 — R$ 74,97 | original R$ 299,88 | -75% | https://store.steampowered.com/app/1174180/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Grand Theft Auto V Enhanced — R$ 74,95 | original R$ 149,90 | -50% | https://store.steampowered.com/app/3240220/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] Cyberpunk 2077 — R$ 59,97 | original R$ 199,90 | -70% | https://store.steampowered.com/app/1091500/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Grand Theft Auto V Enhanced — R$ 74,95 | original R$ 149,90 | -50% | https://store.steampowered.com/app/3240220/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Cyberpunk 2077 — R$ 59,97 | original R$ 199,90 | -70% | https://store.steampowered.com/app/1091500/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] It Takes Two — R$ 39,80 | original R$ 199,00 | -80% | https://store.steampowered.com/app/1426210/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] Resident Evil Requiem — R$ 170,43 | original R$ 299,00 | -43% | https://store.steampowered.com/app/3764200/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Sekiro™: Shadows Die Twice - GOTY Edition — R$ 137,00 | original R$ 274,00 | -50% | https://store.steampowered.com/app/814380/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Sea of Thieves: 2026 Edition — R$ 27,49 | original R$ 109,96 | -75% | https://store.steampowered.com/app/1172620/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Marvel’s Spider-Man Remastered — R$ 99,96 | original R$ 249,90 | -60% | https://store.steampowered.com/app/1817070/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 
 == OBSERVAÇÕES ==
 - A lista principal cobre 42 jogos distintos; o mesmo jogo pode aparecer em mais de uma plataforma e/ou edição, por isso o número de registros é maior que o número de jogos. Não há duplicidade: cada registro é um preço diferente (outra plataforma ou outra edição).
