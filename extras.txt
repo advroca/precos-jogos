@@ -1,7 +1,7 @@
 PREÇOS DE JOGOS — BRASIL (lojas oficiais)
-Consulta: 21/12/2026 15:01 (Brasília)
+Consulta: 22/12/2026 06:13 (Brasília)
 Fonte dos dados: ao vivo
-Última consulta completa bem-sucedida: 21/12/2026 15:01
+Última consulta completa bem-sucedida: 22/12/2026 06:13
 Falhas nesta consulta: nenhuma
 Seção Extras: 10 fixos + 8 especiais da Steam.
 
@@ -14,19 +14,19 @@ Seção Extras: 10 fixos + 8 especiais da Steam.
 [Switch] Hollow Knight — R$ 13,99 | original R$ 27,99 | -50% | promoção até 04/01/2027 04:59 | https://www.nintendo.com/pt-br/store/products/hollow-knight-switch/ | MC — | menor — | PT-BR: —
 [Switch] Hollow Knight: Silksong — R$ 44,99 | original R$ 59,99 | -25% | promoção até 04/01/2027 04:59 | https://www.nintendo.com/pt-br/store/products/hollow-knight-silksong-switch/ | MC — | menor — | PT-BR: —
 [PlayStation — extras]
-[PS5] Devil May Cry 5 Special Edition — R$ 41,22 | original R$ 164,90 | -75% | promoção até 22/12/2026 04:59 | https://store.playstation.com/pt-br/product/UP0102-PPSA01442_00-DMC5SE0000000001 | MC — | menor — | PT-BR: —
-[PS5] Street Fighter 6 — R$ 109,75 | original R$ 219,50 | -50% | promoção até 22/12/2026 04:59 | https://store.playstation.com/pt-br/concept/10001615 | MC — | menor — | PT-BR: —
+[PS5] Devil May Cry 5 Special Edition — R$ 164,90 | preço cheio | https://store.playstation.com/pt-br/product/UP0102-PPSA01442_00-DMC5SE0000000001 | MC — | menor — | PT-BR: —
+[PS5] Street Fighter 6 — R$ 219,50 | preço cheio | https://store.playstation.com/pt-br/concept/10001615 | MC — | menor — | PT-BR: —
 [PS4/PS5] LEGO DC Super-Villains — R$ 229,99 | preço cheio | https://store.playstation.com/pt-br/product/UP1018-CUSA11542_00-LEGODCVILLAINS00 | MC — | menor — | PT-BR: —
 [PS4/PS5] LEGO Marvel Super Heroes — R$ 79,99 | preço cheio | https://store.playstation.com/pt-br/product/UP1018-CUSA00083_00-LEGOMARVEL000000 | MC — | menor — | PT-BR: —
 [Steam — promoções em destaque (fora da lista)]
 [PC (Steam)] Red Dead Redemption 2 — R$ 74,97 | original R$ 299,88 | -75% | https://store.steampowered.com/app/1174180/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Grand Theft Auto V Enhanced — R$ 74,95 | original R$ 149,90 | -50% | https://store.steampowered.com/app/3240220/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] Grand Theft Auto V Enhanced — R$ 74,95 | original R$ 149,90 | -50% | https://store.steampowered.com/app/3240220/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Cyberpunk 2077 — R$ 59,97 | original R$ 199,90 | -70% | https://store.steampowered.com/app/1091500/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Grand Theft Auto V Enhanced — R$ 74,95 | original R$ 149,90 | -50% | https://store.steampowered.com/app/3240220/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] It Takes Two — R$ 39,80 | original R$ 199,00 | -80% | https://store.steampowered.com/app/1426210/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Resident Evil Requiem — R$ 170,43 | original R$ 299,00 | -43% | https://store.steampowered.com/app/3764200/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Sekiro™: Shadows Die Twice - GOTY Edition — R$ 137,00 | original R$ 274,00 | -50% | https://store.steampowered.com/app/814380/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Sea of Thieves: 2026 Edition — R$ 27,49 | original R$ 109,96 | -75% | https://store.steampowered.com/app/1172620/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] Ghost of Tsushima VERSÃO DO DIRETOR — R$ 124,95 | original R$ 249,90 | -50% | https://store.steampowered.com/app/2215430/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 
 == OBSERVAÇÕES ==
 - A lista principal cobre 42 jogos distintos; o mesmo jogo pode aparecer em mais de uma plataforma e/ou edição, por isso o número de registros é maior que o número de jogos. Não há duplicidade: cada registro é um preço diferente (outra plataforma ou outra edição).

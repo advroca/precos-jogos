@@ -1,7 +1,7 @@
 PREÇOS DE JOGOS — BRASIL (lojas oficiais)
-Consulta: 21/12/2026 15:01 (Brasília)
+Consulta: 22/12/2026 06:13 (Brasília)
 Fonte dos dados: ao vivo
-Última consulta completa bem-sucedida: 21/12/2026 15:01
+Última consulta completa bem-sucedida: 22/12/2026 06:13
 Falhas nesta consulta: nenhuma
 Seção PlayStation Store BR: 20 registros.
 
@@ -10,10 +10,10 @@ Seção PlayStation Store BR: 20 registros.
 [PS5] The Blood of Dawnwalker (Edição Eclipse) — R$ 455,90 | preço cheio | https://store.playstation.com/pt-br/product/EP0700-PPSA28000_00-DAWNWALKER000DLX | MC 83 | menor — | PT-BR: —
 [PS5] A Plague Tale: Requiem — R$ 89,97 | original R$ 299,90 | -70% | promoção até 09/01/2027 04:59 | https://store.playstation.com/pt-br/concept/10002255 | MC 85 | menor — | PT-BR: —
 [PS5] Resonance: A Plague Tale Legacy — R$ 254,92 | original R$ 339,90 | -25% | promoção até 09/01/2027 04:59 | https://store.playstation.com/pt-br/product/EP4133-PPSA30601_00-RESONANCEAPLAGUE | MC 84 | menor — | PT-BR: —
-[PS4/PS5] NieR Replicant ver.1.22474487139... — R$ 99,96 | original R$ 249,90 | -60% | promoção até 22/12/2026 04:59 | https://store.playstation.com/pt-br/product/UP0082-CUSA18774_00-0000000000000000/ | MC 83 | menor R$ 99,96 | PT-BR: —
+[PS4/PS5] NieR Replicant ver.1.22474487139... — R$ 249,90 | preço cheio | https://store.playstation.com/pt-br/product/UP0082-CUSA18774_00-0000000000000000/ | MC 83 | menor R$ 99,96 | PT-BR: —
 [PS5] Metaphor: ReFantazio — R$ 109,13 | original R$ 167,90 | -35% | promoção até 09/01/2027 04:59 | https://store.playstation.com/pt-br/concept/10001029 | MC 94 | menor — | PT-BR: —
 [PS5] Hela — R$ 169,90 | preço cheio | https://store.playstation.com/pt-br/concept/10012485/ | MC 76 | menor — | PT-BR: —
-[PS5] Bus Bound (Deluxe) — R$ 149,43 | original R$ 229,90 | -35% | promoção até 22/12/2026 04:59 | https://store.playstation.com/pt-br/product/EP6853-PPSA22482_00-BUSBOUNDDE000000/ | MC 77 | menor R$ 149,43 | PT-BR: —
+[PS5] Bus Bound (Deluxe) — R$ 229,90 | preço cheio | https://store.playstation.com/pt-br/product/EP6853-PPSA22482_00-BUSBOUNDDE000000/ | MC 77 | menor R$ 149,43 | PT-BR: —
 [PS5] Kingdom Hearts III + Re Mind — R$ 137,94 | original R$ 229,90 | -40% | promoção até 09/01/2027 04:59 | https://store.playstation.com/pt-br/product/UP0082-PPSA35999_00-KHHD03RMX0000000 | MC 83 | menor — | PT-BR: —
 [PS5] LEGO Batman: O Legado do Cavaleiro das Trevas (Padrão) — R$ 179,94 | original R$ 299,90 | -40% | promoção até 09/01/2027 04:59 | https://store.playstation.com/pt-br/product/UP1018-PPSA16833_00-LEGOBATMAN000000 | MC 83 | menor R$ 209,93 | PT-BR: —
 [PS5] LEGO Batman: O Legado do Cavaleiro das Trevas (Deluxe) — R$ 239,94 | original R$ 399,90 | -40% | promoção até 09/01/2027 04:59 | https://store.playstation.com/pt-br/product/UP1018-PPSA16833_00-LEGOBATMANDLXEDT | MC 83 | menor — | PT-BR: —
