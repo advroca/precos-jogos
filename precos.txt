@@ -1,9 +1,9 @@
 PREÇOS DE JOGOS — BRASIL (lojas oficiais)
-Consulta: 24/12/2026 06:14 (Brasília)
+Consulta: 24/12/2026 15:01 (Brasília)
 Fonte dos dados: ao vivo
-Última consulta completa bem-sucedida: 24/12/2026 06:14
+Última consulta completa bem-sucedida: 24/12/2026 15:01
 Falhas nesta consulta: nenhuma
-Lista principal: 42 jogos distintos — 55 registros (Nintendo 23, Steam 12, PS 20). Extras: 10 fixos + 8 especiais da Steam.
+Lista principal: 42 jogos distintos — 55 registros (Nintendo 23, Steam 12, PS 20). Extras: 10 fixos + 7 especiais da Steam.
 
 == NINTENDO eSHOP BR ==
 [Switch] Life is Strange: Arcadia Bay Collection — R$ 42,98 | original R$ 214,90 | -80% | promoção até 04/01/2027 04:59 | https://www.nintendo.com/pt-br/store/products/life-is-strange-arcadia-bay-collection-switch/ | MC 66 | menor — | PT-BR: —
@@ -82,12 +82,11 @@ Lista principal: 42 jogos distintos — 55 registros (Nintendo 23, Steam 12, PS 
 [Steam — promoções em destaque (fora da lista)]
 [PC (Steam)] Red Dead Redemption 2 — R$ 74,97 | original R$ 299,88 | -75% | https://store.steampowered.com/app/1174180/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Grand Theft Auto V Enhanced — R$ 74,95 | original R$ 149,90 | -50% | https://store.steampowered.com/app/3240220/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] Grand Theft Auto V Enhanced — R$ 74,95 | original R$ 149,90 | -50% | https://store.steampowered.com/app/3240220/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] iRacing — R$ 14,51 | original R$ 36,27 | -60% | https://store.steampowered.com/app/266410/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Cyberpunk 2077 — R$ 59,97 | original R$ 199,90 | -70% | https://store.steampowered.com/app/1091500/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] iRacing — R$ 14,51 | original R$ 36,27 | -60% | https://store.steampowered.com/app/266410/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] iRacing — R$ 14,51 | original R$ 36,27 | -60% | https://store.steampowered.com/app/266410/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Grand Theft Auto V Enhanced — R$ 74,95 | original R$ 149,90 | -50% | https://store.steampowered.com/app/3240220/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] It Takes Two — R$ 39,80 | original R$ 199,00 | -80% | https://store.steampowered.com/app/1426210/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Resident Evil Requiem — R$ 170,43 | original R$ 299,00 | -43% | https://store.steampowered.com/app/3764200/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Marvel’s Spider-Man Remastered — R$ 99,96 | original R$ 249,90 | -60% | https://store.steampowered.com/app/1817070/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 
 == OBSERVAÇÕES ==
 - A lista principal cobre 42 jogos distintos; o mesmo jogo pode aparecer em mais de uma plataforma e/ou edição, por isso o número de registros é maior que o número de jogos. Não há duplicidade: cada registro é um preço diferente (outra plataforma ou outra edição).
