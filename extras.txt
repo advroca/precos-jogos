@@ -1,9 +1,9 @@
 PREÇOS DE JOGOS — BRASIL (lojas oficiais)
-Consulta: 29/12/2026 15:03 (Brasília)
+Consulta: 30/12/2026 06:13 (Brasília)
 Fonte dos dados: ao vivo
-Última consulta completa bem-sucedida: 29/12/2026 15:03
+Última consulta completa bem-sucedida: 30/12/2026 06:13
 Falhas nesta consulta: nenhuma
-Seção Extras: 10 fixos + 7 especiais da Steam.
+Seção Extras: 10 fixos + 8 especiais da Steam.
 
 == EXTRAS — JOGOS FORA DA LISTA (para achar promoções) ==
 [Nintendo Switch — extras]
@@ -23,9 +23,10 @@ Seção Extras: 10 fixos + 7 especiais da Steam.
 [PC (Steam)] Grand Theft Auto V Enhanced — R$ 74,95 | original R$ 149,90 | -50% | https://store.steampowered.com/app/3240220/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Grand Theft Auto V Enhanced — R$ 74,95 | original R$ 149,90 | -50% | https://store.steampowered.com/app/3240220/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Cyberpunk 2077 — R$ 59,97 | original R$ 199,90 | -70% | https://store.steampowered.com/app/1091500/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] It Takes Two — R$ 39,80 | original R$ 199,00 | -80% | https://store.steampowered.com/app/1426210/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Hogwarts Legacy — R$ 24,99 | original R$ 249,90 | -90% | https://store.steampowered.com/app/990080/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] Sons Of The Forest — R$ 24,02 | original R$ 88,96 | -73% | https://store.steampowered.com/app/1326470/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] It Takes Two — R$ 39,80 | original R$ 199,00 | -80% | https://store.steampowered.com/app/1426210/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Marvel’s Spider-Man Remastered — R$ 99,96 | original R$ 249,90 | -60% | https://store.steampowered.com/app/1817070/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Sekiro™: Shadows Die Twice - GOTY Edition — R$ 137,00 | original R$ 274,00 | -50% | https://store.steampowered.com/app/814380/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 
 == OBSERVAÇÕES ==
 - A lista principal cobre 42 jogos distintos; o mesmo jogo pode aparecer em mais de uma plataforma e/ou edição, por isso o número de registros é maior que o número de jogos. Não há duplicidade: cada registro é um preço diferente (outra plataforma ou outra edição).
