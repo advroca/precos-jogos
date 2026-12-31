@@ -1,7 +1,7 @@
 PREÇOS DE JOGOS — BRASIL (lojas oficiais)
-Consulta: 30/12/2026 19:26 (Brasília)
+Consulta: 31/12/2026 06:12 (Brasília)
 Fonte dos dados: ao vivo
-Última consulta completa bem-sucedida: 30/12/2026 19:26
+Última consulta completa bem-sucedida: 31/12/2026 06:12
 Falhas nesta consulta: nenhuma
 Lista principal: 42 jogos distintos — 55 registros (Nintendo 23, Steam 12, PS 20). Extras: 10 fixos + 8 especiais da Steam.
 
@@ -19,7 +19,7 @@ Lista principal: 42 jogos distintos — 55 registros (Nintendo 23, Steam 12, PS 
 [Switch 2] Ys VIII: Lacrimosa of Dana — R$ 209,99 | preço cheio | pré-venda ainda não aberta | https://www.nintendo.com/pt-br/store/products/ys-viii-lacrimosa-of-dana-switch-2/ | MC 82 | menor — | PT-BR: —
 [Switch 2] Tales of Arise: Premium Edition — R$ 399,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/tales-of-arise-beyond-the-dawn-premium-edition-switch-2/ | MC 79 | menor — | PT-BR: —
 [Switch 2] LEGO Batman: O Legado do Cavaleiro das Trevas (Padrão) — R$ 179,94 | original R$ 299,90 | -40% | promoção até 04/01/2027 04:59 | https://www.nintendo.com/pt-br/store/products/lego-batman-legacy-of-the-dark-knight-switch-2/ | MC 80 | menor — | PT-BR: —
-[Switch 2] LEGO Batman: O Legado do Cavaleiro das Trevas (Deluxe) — R$ 399,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/lego-batman-legacy-of-the-dark-knight-switch-2/ | MC 80 | menor — | PT-BR: —
+[Switch 2] LEGO Batman: O Legado do Cavaleiro das Trevas (Deluxe) — R$ 239,94 | original R$ 399,90 | -40% | promoção até 15/01/2027 04:59 | https://www.nintendo.com/pt-br/store/products/lego-batman-legacy-of-the-dark-knight-switch-2/ | MC 80 | menor — | PT-BR: —
 [Switch 2] Mario Tennis Fever — R$ 389,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/mario-tennis-fever-switch-2/ | MC 76 | menor — | PT-BR: —
 [Switch 2] Rayman Legends Retold — R$ 199,99 | preço cheio | https://www.nintendo.com/pt-br/store/products/rayman-legends-retold-switch-2/ | MC 85 | menor — | PT-BR: —
 [Switch] Super Mario Maker 2 — R$ 329,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/super-mario-maker-2-switch/ | MC 88 | menor R$ 233,83 | PT-BR: —
@@ -69,9 +69,9 @@ Lista principal: 42 jogos distintos — 55 registros (Nintendo 23, Steam 12, PS 
 == EXTRAS — JOGOS FORA DA LISTA (para achar promoções) ==
 [Nintendo Switch — extras]
 [Switch] Hades — R$ 23,11 | original R$ 92,46 | -75% | promoção até 11/01/2027 04:59 | https://www.nintendo.com/pt-br/store/products/hades-switch/ | MC — | menor — | PT-BR: —
-[Switch] Batman: Arkham Trilogy — R$ 98,96 | original R$ 299,90 | -67% | promoção até 31/12/2026 04:59 | https://www.nintendo.com/pt-br/store/products/batman-arkham-trilogy-switch/ | MC — | menor — | PT-BR: —
-[Switch] LEGO DC Super-Villains — R$ 299,99 | preço cheio | https://www.nintendo.com/pt-br/store/products/lego-dc-super-villains-switch/ | MC — | menor — | PT-BR: —
-[Switch] LEGO Marvel Super Heroes — R$ 29,99 | original R$ 199,99 | -85% | promoção até 31/12/2026 04:59 | https://www.nintendo.com/pt-br/store/products/lego-marvel-super-heroes-switch/ | MC — | menor — | PT-BR: —
+[Switch] Batman: Arkham Trilogy — R$ 299,90 | preço cheio | https://www.nintendo.com/pt-br/store/products/batman-arkham-trilogy-switch/ | MC — | menor — | PT-BR: —
+[Switch] LEGO DC Super-Villains — R$ 29,99 | original R$ 299,99 | -90% | promoção até 15/01/2027 04:59 | https://www.nintendo.com/pt-br/store/products/lego-dc-super-villains-switch/ | MC — | menor — | PT-BR: —
+[Switch] LEGO Marvel Super Heroes — R$ 199,99 | preço cheio | https://www.nintendo.com/pt-br/store/products/lego-marvel-super-heroes-switch/ | MC — | menor — | PT-BR: —
 [Switch] Hollow Knight — R$ 13,99 | original R$ 27,99 | -50% | promoção até 04/01/2027 04:59 | https://www.nintendo.com/pt-br/store/products/hollow-knight-switch/ | MC — | menor — | PT-BR: —
 [Switch] Hollow Knight: Silksong — R$ 44,99 | original R$ 59,99 | -25% | promoção até 04/01/2027 04:59 | https://www.nintendo.com/pt-br/store/products/hollow-knight-silksong-switch/ | MC — | menor — | PT-BR: —
 [PlayStation — extras]
@@ -84,10 +84,10 @@ Lista principal: 42 jogos distintos — 55 registros (Nintendo 23, Steam 12, PS 
 [PC (Steam)] Grand Theft Auto V Enhanced — R$ 74,95 | original R$ 149,90 | -50% | https://store.steampowered.com/app/3240220/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Grand Theft Auto V Enhanced — R$ 74,95 | original R$ 149,90 | -50% | https://store.steampowered.com/app/3240220/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Cyberpunk 2077 — R$ 59,97 | original R$ 199,90 | -70% | https://store.steampowered.com/app/1091500/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] It Takes Two — R$ 39,80 | original R$ 199,00 | -80% | https://store.steampowered.com/app/1426210/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Resident Evil Requiem — R$ 170,43 | original R$ 299,00 | -43% | https://store.steampowered.com/app/3764200/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] Hogwarts Legacy — R$ 24,99 | original R$ 249,90 | -90% | https://store.steampowered.com/app/990080/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] Ghost of Tsushima VERSÃO DO DIRETOR — R$ 124,95 | original R$ 249,90 | -50% | https://store.steampowered.com/app/2215430/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] It Takes Two — R$ 39,80 | original R$ 199,00 | -80% | https://store.steampowered.com/app/1426210/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Sekiro™: Shadows Die Twice - GOTY Edition — R$ 137,00 | original R$ 274,00 | -50% | https://store.steampowered.com/app/814380/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Marvel’s Spider-Man Remastered — R$ 99,96 | original R$ 249,90 | -60% | https://store.steampowered.com/app/1817070/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 
 == OBSERVAÇÕES ==
 - A lista principal cobre 42 jogos distintos; o mesmo jogo pode aparecer em mais de uma plataforma e/ou edição, por isso o número de registros é maior que o número de jogos. Não há duplicidade: cada registro é um preço diferente (outra plataforma ou outra edição).
