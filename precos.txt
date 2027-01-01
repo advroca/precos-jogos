@@ -1,8 +1,8 @@
 PREÇOS DE JOGOS — BRASIL (lojas oficiais)
-Consulta: 01/01/2027 06:13 (Brasília)
+Consulta: 01/01/2027 14:55 (Brasília)
 Fonte dos dados: ao vivo
-Última consulta completa bem-sucedida: 01/01/2027 06:13
-Falhas nesta consulta: nenhuma
+Última consulta completa bem-sucedida: ainda nenhuma
+Falhas nesta consulta: PlayStation (ver linhas ERRO e/ou dados em cache abaixo)
 Lista principal: 42 jogos distintos — 55 registros (Nintendo 23, Steam 12, PS 20). Extras: 10 fixos + 8 especiais da Steam.
 
 == NINTENDO eSHOP BR ==
@@ -46,7 +46,7 @@ Lista principal: 42 jogos distintos — 55 registros (Nintendo 23, Steam 12, PS 
 
 == PLAYSTATION STORE BR ==
 [PS5] The Blood of Dawnwalker (Padrão) — R$ 319,92 | original R$ 399,90 | -20% | promoção até 09/01/2027 04:59 | https://store.playstation.com/pt-br/product/EP0700-PPSA28000_00-DAWNWALKER00GAME | MC 83 | menor R$ 319,92 | PT-BR: —
-[PS5] The Blood of Dawnwalker (Edição Eclipse) — R$ 455,90 | preço cheio | https://store.playstation.com/pt-br/product/EP0700-PPSA28000_00-DAWNWALKER000DLX | MC 83 | menor — | PT-BR: —
+[PS5] The Blood of Dawnwalker (Edição Eclipse) — ERRO: página vazia ou sem resposta
 [PS5] A Plague Tale: Requiem — R$ 89,97 | original R$ 299,90 | -70% | promoção até 09/01/2027 04:59 | https://store.playstation.com/pt-br/concept/10002255 | MC 85 | menor — | PT-BR: —
 [PS5] Resonance: A Plague Tale Legacy — R$ 254,92 | original R$ 339,90 | -25% | promoção até 09/01/2027 04:59 | https://store.playstation.com/pt-br/product/EP4133-PPSA30601_00-RESONANCEAPLAGUE | MC 84 | menor — | PT-BR: —
 [PS4/PS5] NieR Replicant ver.1.22474487139... — R$ 249,90 | preço cheio | https://store.playstation.com/pt-br/product/UP0082-CUSA18774_00-0000000000000000/ | MC 83 | menor R$ 99,96 | PT-BR: —
@@ -80,14 +80,14 @@ Lista principal: 42 jogos distintos — 55 registros (Nintendo 23, Steam 12, PS 
 [PS4/PS5] LEGO DC Super-Villains — R$ 229,99 | preço cheio | https://store.playstation.com/pt-br/product/UP1018-CUSA11542_00-LEGODCVILLAINS00 | MC — | menor — | PT-BR: —
 [PS4/PS5] LEGO Marvel Super Heroes — R$ 79,99 | preço cheio | https://store.playstation.com/pt-br/product/UP1018-CUSA00083_00-LEGOMARVEL000000 | MC — | menor — | PT-BR: —
 [Steam — promoções em destaque (fora da lista)]
-[PC (Steam)] iRacing — R$ 14,51 | original R$ 36,27 | -60% | https://store.steampowered.com/app/266410/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Red Dead Redemption 2 — R$ 74,97 | original R$ 299,88 | -75% | https://store.steampowered.com/app/1174180/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] Grand Theft Auto V Enhanced — R$ 74,95 | original R$ 149,90 | -50% | https://store.steampowered.com/app/3240220/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] Grand Theft Auto V Enhanced — R$ 74,95 | original R$ 149,90 | -50% | https://store.steampowered.com/app/3240220/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] iRacing — R$ 14,51 | original R$ 36,27 | -60% | https://store.steampowered.com/app/266410/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] iRacing — R$ 14,51 | original R$ 36,27 | -60% | https://store.steampowered.com/app/266410/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
-[PC (Steam)] Cyberpunk 2077 — R$ 59,97 | original R$ 199,90 | -70% | https://store.steampowered.com/app/1091500/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 [PC (Steam)] It Takes Two — R$ 39,80 | original R$ 199,00 | -80% | https://store.steampowered.com/app/1426210/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Grand Theft Auto V Enhanced — R$ 74,95 | original R$ 149,90 | -50% | https://store.steampowered.com/app/3240220/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Cyberpunk 2077 — R$ 59,97 | original R$ 199,90 | -70% | https://store.steampowered.com/app/1091500/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Marvel’s Spider-Man Remastered — R$ 99,96 | original R$ 249,90 | -60% | https://store.steampowered.com/app/1817070/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Hogwarts Legacy — R$ 24,99 | original R$ 249,90 | -90% | https://store.steampowered.com/app/990080/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
+[PC (Steam)] Ghost of Tsushima VERSÃO DO DIRETOR — R$ 124,95 | original R$ 249,90 | -50% | https://store.steampowered.com/app/2215430/?cc=br&l=brazilian | MC — | menor — | PT-BR: —
 
 == OBSERVAÇÕES ==
 - A lista principal cobre 42 jogos distintos; o mesmo jogo pode aparecer em mais de uma plataforma e/ou edição, por isso o número de registros é maior que o número de jogos. Não há duplicidade: cada registro é um preço diferente (outra plataforma ou outra edição).
